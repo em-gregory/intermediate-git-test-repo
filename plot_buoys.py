@@ -4,7 +4,7 @@ import matplotlib.pyplot as plt
 import pandas as pd
 
 
-def plot_buoy_data():
+def emma_plot_buoy_locs():
 
     # Load North Atlantic geojson
     north_atlantic = gpd.read_file("data/north_atlantic.geojson")
@@ -53,4 +53,4 @@ def plot_buoy_data():
 
 
 if __name__ == "__main__":
-    plot_buoy_data()
+    emma_plot_buoy_locs()
